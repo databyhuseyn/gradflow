@@ -34,7 +34,7 @@ GradFlow is designed to be installed easily. If `nvcc` (CUDA) is available, it c
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/gradflow.git
+git clone https://github.com/databyhuseyn/gradflow.git
 cd gradflow
 
 # Install via pip
